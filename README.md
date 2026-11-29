@@ -14,7 +14,7 @@ Awesome Shopware 6 plugins, resources, themes, etc
 
 ### Payment Service Providers
 
-* [Mollie >6.x](https://github.com/mollie/Shopware6) ⭐ 66 | 🐛 3 | 🌐 PHP | 📅 2026-11-28
+* [Mollie >6.x](https://github.com/mollie/Shopware6) ⭐ 66 | 🐛 3 | 🌐 PHP | 📅 2026-11-29
 * [Adyen >6.3](https://github.com/Adyen/adyen-shopware6) ⭐ 24 | 🐛 3 | 🌐 PHP | 📅 2026-11-27
 * [PayOne >6.1](https://github.com/PAYONE-GmbH/shopware-6) ⭐ 20 | 🐛 12 | 🌐 PHP | 📅 2026-10-08
 * [MultiSafePay >6.4](https://github.com/MultiSafepay/shopware6) ⭐ 18 | 🐛 1 | 🌐 PHP | 📅 2026-08-27
@@ -72,7 +72,7 @@ Awesome Shopware 6 plugins, resources, themes, etc
 
 ### Administration
 
-* [Two Factor Auth 2FA > 6.x](https://github.com/runelaenen/shopware6-two-factor-auth) ⭐ 44 | 🐛 8 | 🌐 PHP | 📅 2026-10-29
+* [Two Factor Auth 2FA > 6.x](https://github.com/runelaenen/shopware6-two-factor-auth) ⭐ 45 | 🐛 8 | 🌐 PHP | 📅 2026-10-29
 * [Redirects >6.x](https://github.com/runelaenen/sw6-redirects) ⭐ 25 | 🐛 3 | 🌐 PHP | 📅 2023-10-20
 * [Order Advanced Filter >6.3](https://github.com/leduc92/sbuorderadvancedfilter) ⭐ 19 | 🐛 0 | 🌐 Twig | 📅 2021-08-14
 * [Zero Margin Default CMS Blocks >6.4](https://github.com/MelvinAchterhuis/MelvZeroMarginBlocks) ⭐ 16 | 🐛 0 | 🌐 JavaScript | 📅 2025-10-23
@@ -91,7 +91,7 @@ Awesome Shopware 6 plugins, resources, themes, etc
 ### Customer Experience
 
 * [Shopware 6 Blog Plugin >6.x](https://github.com/Werkstattl/OpenBlogware) ⭐ 46 | 🐛 0 | 🌐 PHP | 📅 2026-11-24
-* [Two Factor Auth 2FA >6.x](https://github.com/runelaenen/shopware6-two-factor-auth) ⭐ 44 | 🐛 8 | 🌐 PHP | 📅 2026-10-29
+* [Two Factor Auth 2FA >6.x](https://github.com/runelaenen/shopware6-two-factor-auth) ⭐ 45 | 🐛 8 | 🌐 PHP | 📅 2026-10-29
 * [Frosh Platform Share Basket >6.4](https://github.com/FriendsOfShopware/FroshPlatformShareBasket) ⭐ 20 | 🐛 9 | 🌐 PHP | 📅 2026-03-25
 * [Passkey / WebAuthn login >6.7](https://github.com/actualizer/ActPasskey) ⭐ 1 | 🐛 0 | 🌐 PHP | 📅 2026-11-23 (Passwordless login for storefront customers and admin users, with usernameless sign-in, self-service passkey management and multi-domain support.)
 
@@ -163,4 +163,4 @@ Awesome Shopware 6 plugins, resources, themes, etc
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
